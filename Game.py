@@ -123,6 +123,11 @@ class Game:
                 self.next_stage()
                 return
 
+            # can_check = (self.call_value == self.players[self.next_player_index].bet_pot)
+            # if (self.next_player_index == self.last_raiser_index) and (self.raise_counter >= 1 and can_check):
+            #     self.next_stage()
+            #     return
+
         while self.players[self.next_player_index].folded or self.players[self.next_player_index].all_in:
             self.next_player_index = self.next_player_index + 1 if self.next_player_index + 1 < len(self.players) else 0
 
